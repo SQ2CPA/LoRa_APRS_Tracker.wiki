@@ -66,6 +66,8 @@ Control how your position beacons are transmitted.
 * **Smart beacon**: Enables an algorithm that adjusts the beacon rate based on speed and direction changes. This is useful for mobile stations to report their position more frequently when turning or changing speed, and less frequently when stationary or moving in a straight line. Options are `Disabled`, `Car`, `Bike`, or `Runner`.
 * **Send Beacon**: A button to manually trigger a single beacon transmission immediately.
 
+    * **➡️ You can read more about Smart Beacon vs Beacon Interval: [Understanding Smart Beacon](https://github.com/SQ2CPA/LoRa_APRS_Tracker/wiki/Understanding-Smart-Beacon)**
+
 ### Digipeater Settings
 
 Configure the device to act as a digital repeater (digipeater).
