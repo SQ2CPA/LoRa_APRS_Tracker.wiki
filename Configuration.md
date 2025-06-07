@@ -80,6 +80,8 @@ Configure the device to act as a digital repeater (digipeater).
 
 * **Enable Telemetry**: Check this box to enable the transmission of telemetry data.
 
+    * **➡️ You can read more about Telemetry: [How Telemetry works](https://github.com/SQ2CPA/LoRa_APRS_Tracker/wiki/How-Telemetry-works)**
+
 ### Voltage Monitoring
 
 This section allows you to monitor and report the voltage of the internal battery and/or an external power source.
