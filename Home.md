@@ -1,5 +1,3 @@
-# LoRa APRS Tracker - RF-Focused Solution
-
 **LoRa APRS Tracker** is a software solution designed with a strong focus on RF-based APRS communication at **434.855 MHz** **1200 bps**. This project prioritizes reliable radio-frequency (RF) communication and **tracker** functionality, rather than acting as only tracker to send your position. If you're looking for an RF-centric solution tailored for LoRa APRS operations, this is the software for you.
 
 ---
