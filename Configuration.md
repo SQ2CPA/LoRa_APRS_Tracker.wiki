@@ -48,11 +48,16 @@ Here you can configure how the device connects to WiFi and how its own Access Po
 
 ### LoRa RF Settings
 
-Configure the radio parameters for LoRa communication. There are separate settings for transmitting (TX) and receiving (RX).
+Configure the radio parameters for LoRa communication. This section allows selecting preset transmission frequencies or defining custom parameters for the transmitter (TX) and receiver (RX).
 
-* **Transmitter (TX)**:
-    * **Frequency (MHz)**: The frequency for sending LoRa packets.
-    * **Speed**: A dropdown list to select the LoRa modulation parameters (Bandwidth, Coding Rate, Spreading Factor) which determine the transmission speed (bps).
+* **TX Frequency Selection**: Select one or more preset checkboxes to transmit beacons on specific frequencies with predefined speeds.
+    * `434.855 MHz (1200bps)`
+    * `433.775 MHz (300bps)`
+    * `439.9125 MHz (300bps)`
+    * **Custom (below)**: Check this to manually set the transmitter parameters in the fields below.
+* **Transmitter (TX) - Custom Settings**:
+    * **Custom Frequency (MHz)**: Manually define the frequency for sending LoRa packets if the "Custom" option is selected.
+    * **Custom Speed**: A dropdown list to select custom LoRa modulation parameters (Bandwidth, Coding Rate, Spreading Factor) which determine the transmission speed (bps).
     * **Power (dBm)**: The transmission power of the radio module.
 * **Receiver (RX)**:
     * **Frequency (MHz)**: The frequency for listening for LoRa packets.
@@ -117,8 +122,16 @@ Configure the device to act as a Terminal Node Controller (TNC) using the KISS p
 
 * **Web Password**: Set a password to protect access to this web configuration interface. Leave it blank for no password.
 
+### Display Settings
+
+This new section allows you to manage the settings for the device's built-in display.
+
+* **Enable display**: Check this box to activate the display.
+* **Display timeout**: Specify the time in seconds after which the display will automatically turn off to save power. A value of `0` disables this feature, keeping the display on permanently.
+
 ### Advanced Settings
 
+* **CPU frequency**: Select the operating frequency for the device's processor. Options include `40 MHz`, `80 MHz`, `160 MHz`, and `240 MHz`.
 * **Ignored callsigns (blacklist)**: A comma-separated list of callsigns from which packets should be ignored.
 * **Don't send blacklisted packets via TNC**: If checked, packets from blacklisted callsigns will not be forwarded to the TNC interfaces.
 * **Admins callsigns (station operators)**: A comma-separated list of callsigns that have administrative privileges (e.g., for remote commands).
