@@ -1,5 +1,3 @@
-# Button Functions
-
 The functionality of the buttons can differ depending on the specific LoRa APRS tracker device you are using. This page outlines the button operations for the most common devices.
 
 ---
